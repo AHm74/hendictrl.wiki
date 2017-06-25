@@ -19,7 +19,7 @@ By adding two relays and some kind of control for them it would be easy to switc
 ## CraftBeerPi 2
 See [CBP2 wiki](https://github.com/Manuel83/craftbeerpi/wiki/Hendi-Induction-cooker-model-3500-M--Setup)
 
-## Craftbeerpi 3
+## CraftBeerPi 3
 See https://github.com/AHm74/hendictrl
 
 # How to tune the PID controller
